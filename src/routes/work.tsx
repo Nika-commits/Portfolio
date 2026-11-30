@@ -31,7 +31,7 @@ function RouteComponent() {
 
 export const releases: Timeline[] = [
     {
-        date: "Apr 2026 - Present",
+        date: "Apr 2026 - Dec 2026",
         company: "Restobrain",
         content: <FrontendDeveloper />,
     },
