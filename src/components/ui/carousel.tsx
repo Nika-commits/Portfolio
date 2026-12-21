@@ -200,7 +200,7 @@ function CarouselPrevious({
 
 function CarouselNext({
     className,
-    variant = "secondary",
+    variant = "outline",
     size = "icon-lg",
     ...props
 }: React.ComponentProps<typeof Button>) {

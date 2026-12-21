@@ -1,3 +1,4 @@
+import { IconBrandVsco } from "@tabler/icons-react";
 import { Cake, GraduationCap, Mail, MapPinHouse } from "lucide-react";
 import UnderlineWrapper from "./UnderlineWrapper";
 
@@ -32,6 +33,16 @@ export default function QuickLinks() {
                     className="text-xs md:text-xs font-medium"
                 >
                     Kathmandu, Nepal 🇳🇵
+                </UnderlineWrapper>
+            </div>
+
+            <div className="flex items-center gap-2">
+                <IconBrandVsco size={14} className="shrink-0 text-primary" />
+                <UnderlineWrapper
+                    href="https://vsco.co/ispranish/gallery"
+                    className="text-xs md:text-xs font-medium"
+                >
+                    VSCO
                 </UnderlineWrapper>
             </div>
 
